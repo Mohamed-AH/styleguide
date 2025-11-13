@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional style guide showcasing modern web design components, typography, and UI patterns for attracting freelance opportunities and recruiters.">
+  <title>Professional Style Guide - Modern Web Design System</title>
+
+  <!-- Google Fonts - Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a href="/">StyleGuide</a>
+    </div>
+    <ul class="navbar-menu">
+      <li><a href="#colors" class="navbar-link active">Colors</a></li>
+      <li><a href="#typography" class="navbar-link">Typography</a></li>
+      <li><a href="#components" class="navbar-link">Components</a></li>
+      <li><a href="#forms" class="navbar-link">Forms</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="bg-gray-50 py-12">
+      <div class="container">
+        <div class="text-center">
+          <h1 class="heading-1 mb-4">Professional Style Guide</h1>
+          <p class="text-large text-gray mb-6">
+            A comprehensive design system for building modern, responsive, and accessible web experiences.
+          </p>
+          <div class="d-flex justify-center gap-4">
+            <button class="btn btn-primary btn-lg">Get Started</button>
+            <button class="btn btn-secondary btn-lg">View Documentation</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Color Palette Section -->
+    <section id="colors" class="py-12">
+      <div class="container">
+        <h2 class="heading-2 mb-6">Color Palette</h2>
+
+        <h3 class="heading-4 mb-4">Primary Colors</h3>
+        <div class="row mb-8">
+          <div class="col-6 col-md-4 col-lg-2 mb-4">
+            <div style="background-color: var(--color-primary-50); height: 100px; border-radius: var(--radius-lg); border: 1px solid var(--color-gray-200);"></div>
+            <p class="text-small mt-2">Primary 50</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 mb-4">
+            <div style="background-color: var(--color-primary-100); height: 100px; border-radius: var(--radius-lg); border: 1px solid var(--color-gray-200);"></div>
+            <p class="text-small mt-2">Primary 100</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 mb-4">
+            <div style="background-color: var(--color-primary-300); height: 100px; border-radius: var(--radius-lg); border: 1px solid var(--color-gray-200);"></div>
+            <p class="text-small mt-2">Primary 300</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 mb-4">
+            <div style="background-color: var(--color-primary-500); height: 100px; border-radius: var(--radius-lg); border: 1px solid var(--color-gray-200);"></div>
+            <p class="text-small mt-2">Primary 500</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 mb-4">
+            <div style="background-color: var(--color-primary-700); height: 100px; border-radius: var(--radius-lg); border: 1px solid var(--color-gray-200);"></div>
+            <p class="text-small mt-2">Primary 700</p>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2 mb-4">
+            <div style="background-color: var(--color-primary-900); height: 100px; border-radius: var(--radius-lg); border: 1px solid var(--color-gray-200);"></div>
+            <p class="text-small mt-2">Primary 900</p>
+          </div>
+        </div>
+
+        <h3 class="heading-4 mb-4">Semantic Colors</h3>
+        <div class="row mb-8">
+          <div class="col-6 col-md-3 mb-4">
+            <div style="background-color: var(--color-success-500); height: 100px; border-radius: var(--radius-lg);"></div>
+            <p class="text-small mt-2">Success</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <div style="background-color: var(--color-warning-500); height: 100px; border-radius: var(--radius-lg);"></div>
+            <p class="text-small mt-2">Warning</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <div style="background-color: var(--color-error-500); height: 100px; border-radius: var(--radius-lg);"></div>
+            <p class="text-small mt-2">Error</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <div style="background-color: var(--color-info-500); height: 100px; border-radius: var(--radius-lg);"></div>
+            <p class="text-small mt-2">Info</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Typography Section -->
+    <section id="typography" class="bg-gray-50 py-12">
+      <div class="container">
+        <h2 class="heading-2 mb-6">Typography</h2>
+
+        <div class="mb-8">
+          <h1 class="heading-1">Heading 1 - Display Heading</h1>
+          <h2 class="heading-2">Heading 2 - Page Title</h2>
+          <h3 class="heading-3">Heading 3 - Section Title</h3>
+          <h4 class="heading-4">Heading 4 - Subsection</h4>
+          <h5 class="heading-5">Heading 5 - Minor Heading</h5>
+          <h6 class="heading-6">Heading 6 - Smallest Heading</h6>
+        </div>
+
+        <div class="mb-8">
+          <p class="text-large">
+            This is large body text. Perfect for introductions and important paragraphs that need emphasis.
+          </p>
+          <p class="body-text">
+            This is regular body text. The Inter font family provides excellent readability across all devices and screen sizes. It features a tall x-height and clear letterforms that remain legible even at small sizes.
+          </p>
+          <p class="text-small">
+            This is small text used for captions, labels, and supplementary information.
+          </p>
+        </div>
+
+        <div>
+          <p>
+            Here is a <a href="#">text link</a> within a paragraph. Links are styled with the primary color and underline on hover for clear affordance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons Section -->
+    <section id="components" class="py-12">
+      <div class="container">
+        <h2 class="heading-2 mb-6">Components</h2>
+
+        <h3 class="heading-4 mb-4">Buttons</h3>
+
+        <div class="mb-6">
+          <h4 class="heading-6 mb-3">Button Variants</h4>
+          <div class="d-flex gap-4 mb-4">
+            <button class="btn btn-primary">Primary Button</button>
+            <button class="btn btn-secondary">Secondary Button</button>
+            <button class="btn btn-outline">Outline Button</button>
+          </div>
+          <div class="d-flex gap-4 mb-4">
+            <button class="btn btn-success">Success Button</button>
+            <button class="btn btn-danger">Danger Button</button>
+            <button class="btn btn-primary" disabled>Disabled Button</button>
+          </div>
+        </div>
+
+        <div class="mb-8">
+          <h4 class="heading-6 mb-3">Button Sizes</h4>
+          <div class="d-flex align-center gap-4">
+            <button class="btn btn-primary btn-sm">Small</button>
+            <button class="btn btn-primary btn-md">Medium</button>
+            <button class="btn btn-primary btn-lg">Large</button>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <h3 class="heading-4 mb-4 mt-8">Cards</h3>
+        <div class="row">
+          <div class="col-12 col-md-6 col-lg-4 mb-6">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Card Title</h3>
+              </div>
+              <div class="card-body">
+                <p class="mb-4">
+                  This is a card component with a header, body, and footer. Cards are perfect for displaying grouped content.
+                </p>
+                <p class="text-small text-gray mb-0">
+                  Last updated 3 mins ago
+                </p>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-primary btn-sm">Learn More</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 mb-6">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Feature Highlight</h3>
+              </div>
+              <div class="card-body">
+                <p class="mb-0">
+                  Cards can contain any content including images, lists, forms, and interactive elements.
+                </p>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-secondary btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 mb-6">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Responsive Design</h3>
+              </div>
+              <div class="card-body">
+                <p class="mb-0">
+                  All components are fully responsive and work seamlessly across devices from mobile to desktop.
+                </p>
+              </div>
+              <div class="card-footer">
+                <button class="btn btn-outline btn-sm">Explore</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alerts -->
+        <h3 class="heading-4 mb-4 mt-8">Alerts</h3>
+        <div class="alert alert-info">
+          <strong>Info:</strong> This is an informational alert with important information.
+        </div>
+        <div class="alert alert-success">
+          <strong>Success:</strong> Your action was completed successfully!
+        </div>
+        <div class="alert alert-warning">
+          <strong>Warning:</strong> Please review this warning before proceeding.
+        </div>
+        <div class="alert alert-error">
+          <strong>Error:</strong> Something went wrong. Please try again.
+        </div>
+      </div>
+    </section>
+
+    <!-- Forms Section -->
+    <section id="forms" class="bg-gray-50 py-12">
+      <div class="container">
+        <h2 class="heading-2 mb-6">Form Elements</h2>
+
+        <div class="row">
+          <div class="col-12 col-lg-6">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Contact Form</h3>
+              </div>
+              <div class="card-body">
+                <form>
+                  <div class="form-group">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                    <span class="form-help">We'll never share your email with anyone else.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="subject" class="form-label">Subject</label>
+                    <select id="subject" class="form-select" required>
+                      <option value="">Select a subject...</option>
+                      <option value="general">General Inquiry</option>
+                      <option value="freelance">Freelance Opportunity</option>
+                      <option value="recruitment">Recruitment</option>
+                      <option value="support">Support</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" class="form-textarea" placeholder="Your message here..." required></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <div class="form-check">
+                      <input type="checkbox" id="newsletter" class="form-check-input">
+                      <label for="newsletter" class="form-check-label">
+                        Subscribe to newsletter
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="d-flex gap-4">
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                    <button type="reset" class="btn btn-outline">Reset</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Form Validation States</h3>
+              </div>
+              <div class="card-body">
+                <div class="form-group">
+                  <label for="valid-input" class="form-label">Valid Input</label>
+                  <input type="text" id="valid-input" class="form-input is-valid" value="Valid input">
+                  <span class="form-success">Looks good!</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="invalid-input" class="form-label">Invalid Input</label>
+                  <input type="text" id="invalid-input" class="form-input is-invalid" value="">
+                  <span class="form-error">This field is required.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="disabled-input" class="form-label">Disabled Input</label>
+                  <input type="text" id="disabled-input" class="form-input" value="Disabled input" disabled>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Radio Buttons</label>
+                  <div class="form-check">
+                    <input type="radio" id="option1" name="options" class="form-check-input" checked>
+                    <label for="option1" class="form-check-label">Option 1</label>
+                  </div>
+                  <div class="form-check">
+                    <input type="radio" id="option2" name="options" class="form-check-input">
+                    <label for="option2" class="form-check-label">Option 2</label>
+                  </div>
+                  <div class="form-check">
+                    <input type="radio" id="option3" name="options" class="form-check-input">
+                    <label for="option3" class="form-check-label">Option 3</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid System Section -->
+    <section class="py-12">
+      <div class="container">
+        <h2 class="heading-2 mb-6">Grid System</h2>
+        <p class="mb-6">
+          A flexible 12-column grid system that's fully responsive. Columns automatically stack on mobile devices.
+        </p>
+
+        <div class="row mb-4">
+          <div class="col-12">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center;">
+              col-12 (Full Width)
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-6">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center;">
+              col-6
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center;">
+              col-6
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-4">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center;">
+              col-4
+            </div>
+          </div>
+          <div class="col-4">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center;">
+              col-4
+            </div>
+          </div>
+          <div class="col-4">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center;">
+              col-4
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center; margin-bottom: var(--space-4);">
+              Responsive
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center; margin-bottom: var(--space-4);">
+              Grid
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center; margin-bottom: var(--space-4);">
+              System
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div style="background-color: var(--color-primary-100); padding: var(--space-4); border-radius: var(--radius-lg); text-align: center; margin-bottom: var(--space-4);">
+              Demo
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8" style="color: white;">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-4 mb-6">
+            <h3 class="heading-5" style="color: white;">About</h3>
+            <p style="color: var(--color-gray-400);">
+              A professional style guide designed to help you build beautiful, accessible, and responsive websites.
+            </p>
+          </div>
+          <div class="col-12 col-md-4 mb-6">
+            <h3 class="heading-5" style="color: white;">Quick Links</h3>
+            <ul style="list-style: none;">
+              <li style="margin-bottom: var(--space-2);"><a href="#" style="color: var(--color-gray-400);">Documentation</a></li>
+              <li style="margin-bottom: var(--space-2);"><a href="#" style="color: var(--color-gray-400);">Components</a></li>
+              <li style="margin-bottom: var(--space-2);"><a href="#" style="color: var(--color-gray-400);">Examples</a></li>
+              <li style="margin-bottom: var(--space-2);"><a href="#" style="color: var(--color-gray-400);">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-4 mb-6">
+            <h3 class="heading-5" style="color: white;">Contact</h3>
+            <p style="color: var(--color-gray-400);">
+              Have questions? Feel free to reach out for freelance opportunities or collaborations.
+            </p>
+            <button class="btn btn-primary mt-4">Get in Touch</button>
+          </div>
+        </div>
+        <div class="text-center mt-8" style="padding-top: var(--space-8); border-top: 1px solid var(--color-gray-700); color: var(--color-gray-400);">
+          <p>&copy; 2025 Professional Style Guide. Built with care for developers and designers.</p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+</body>
+</html>
