@@ -1,0 +1,71 @@
+# ------------------------------------ #
+#       Operating System Files         #
+# ------------------------------------ #
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+---
+
+# ------------------------------------ #
+#         VS Code and IDEs             #
+# ------------------------------------ #
+
+# VS Code specific files and folders
+# This folder holds user-specific workspace settings, tasks, and launch configurations.
+# It should generally be ignored unless you are sharing essential configs (like build tasks).
+.vscode/
+
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+# Include this if you might use another IDE later
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim/Emacs/Nano
+*~
+*.swp
+\#*#
+
+---
+
+# ------------------------------------ #
+#    Temporary, Build, and Logs        #
+# ------------------------------------ #
+
+# General Build/Output Directories
+# You will add more specific ones later (e.g., 'dist', 'out')
+/build/
+/target/
+
+# Logs and Temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Compiled files
+*.obj
+*.exe
+*.dll
+*.so
+*.o
+*.a
+
+---
+
+# ------------------------------------ #
+#           Sensitive Data             #
+# ------------------------------------ #
+
+# Environment variables
+.env
+.env.*

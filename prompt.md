@@ -1,0 +1,1 @@
+help me with a prompt to make a professional level style guide for a modern responsive website , the aim to attract freelance opportunities and recruiters so we need to be error free as much as possible and very likeable for the genreal public. use well tested /used fonts and color combos ui ux . 
