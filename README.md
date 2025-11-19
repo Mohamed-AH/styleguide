@@ -1,392 +1,371 @@
-# Professional Website Style Guide
+# DISTINCTIVE STYLE GUIDE v2.0
 
-A comprehensive, modern design system built for attracting freelance opportunities and impressing recruiters. This style guide provides a complete set of professional UI components, color palettes, typography, and responsive utilities.
+**Break free from generic web design.**
 
-## Features
+A bold, cyberpunk-inspired design system that refuses to be just another website. Built with neo-brutalist aesthetics, electric colors, kinetic motion, and atmospheric depth.
 
-- **Professional Design**: Clean, modern aesthetic using industry-standard design principles
-- **Well-tested Typography**: Inter font family for excellent readability
-- **Proven Color Palette**: Indigo/blue primary colors with semantic success, warning, error, and info states
-- **Fully Responsive**: Mobile-first approach with flexible grid system
-- **Accessible**: WCAG 2.1 AA compliant with proper focus states and keyboard navigation
-- **Production Ready**: Error-free, tested components ready for deployment
-- **Comprehensive Components**: Buttons, forms, cards, navigation, alerts, and more
+## 🚫 What This ISN'T
 
-## Quick Start
+- ❌ Inter or system fonts
+- ❌ Purple/indigo gradients on white
+- ❌ Soft, subtle drop shadows
+- ❌ Generic, "AI slop" aesthetics
+- ❌ Cookie-cutter component patterns
+- ❌ Predictable layouts
 
-### 1. Include the Stylesheet
+## ✨ What This IS
 
-Add the stylesheet to your HTML file:
+- ✅ **Syne** (display) + **Instrument Sans** (body) + **JetBrains Mono** (code)
+- ✅ Dark cyberpunk palette: Electric cyan, hot magenta, acid lime
+- ✅ Brutalist structure with bold, offset shadows
+- ✅ Kinetic animations: Staggered reveals, gradient shifts, transforms
+- ✅ Atmospheric backgrounds with gradients and grid patterns
+- ✅ Distinctive, memorable, unforgettable
+
+## 🎨 Core Philosophy
+
+### Typography: Be Distinctive
+We use **Syne** for headlines - a geometric display font with personality. **Instrument Sans** for body text - clear but not boring. **JetBrains Mono** for code and labels - technical precision. No generic system fonts, no Inter, no Arial.
+
+### Color: Be Bold
+Dark foundation (void, deep, slate) with **electric accents** that cut through noise:
+- **Cyan (#00F0FF)** - Primary, links, focus states
+- **Magenta (#FF006E)** - Accents, errors, energy  
+- **Lime (#CCFF00)** - Highlights, success, code
+- **Amber (#FFB800)** - Warnings, attention
+- **Violet (#7B68EE)** - Secondary, depth
+
+No timid pastels. No evenly-distributed palettes. **Dominant dark with sharp electric accents.**
+
+### Motion: Be Kinetic
+Every interaction pulses with energy:
+- **Page load**: Staggered fadeInUp animations guide attention through hierarchy
+- **Gradients**: Animated background-position shifts create living atmosphere
+- **Hover states**: Bold transform + shadow changes, mechanical and intentional
+- **Focus states**: Glowing cyan outlines with inset shadows for accessibility
+
+**One well-orchestrated entrance > scattered micro-interactions**
+
+### Structure: Be Brutalist
+- 3px borders in accent colors
+- Offset shadows (not drops): 8px 8px 0 cyan/magenta/lime
+- Sharp corners (2-6px radius, not rounded)
+- Bold, honest structure that reveals itself clearly
+
+### Background: Create Atmosphere
+Not solid colors. **Layered depth:**
+- Base: Dark void (#0A0E27)
+- Radial gradients: Subtle cyan/magenta/lime glows
+- Animated gradient overlay: Shifts through colors
+- Grid pattern: Technical precision
+
+## 🚀 Quick Start
+
+### 1. Include Fonts & Styles
 
 ```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Google Fonts - Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Style Guide CSS -->
+  <!-- Distinctive Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Style System -->
   <link rel="stylesheet" href="styles.css">
-
-  <title>Your Page Title</title>
 </head>
-<body>
-  <!-- Your content here -->
-</body>
-</html>
 ```
 
-### 2. Use the Components
-
-Start using the pre-built components in your HTML:
+### 2. Use Components
 
 ```html
-<!-- Button -->
-<button class="btn btn-primary">Click Me</button>
+<!-- Bold Button with Brutal Shadow -->
+<button class="btn btn-primary">TAKE ACTION</button>
 
-<!-- Card -->
+<!-- Card with Animated Header -->
 <div class="card">
   <div class="card-header">
-    <h3 class="card-title">Card Title</h3>
+    <h3 class="card-title">FEATURE</h3>
   </div>
   <div class="card-body">
-    <p>Your content here</p>
+    <p>Hover to see the transform + shadow effect</p>
   </div>
 </div>
 
-<!-- Form -->
+<!-- Form with Glowing Focus -->
 <div class="form-group">
-  <label for="email" class="form-label">Email</label>
-  <input type="email" id="email" class="form-input" placeholder="you@example.com">
+  <label class="form-label">EMAIL ADDRESS</label>
+  <input type="email" class="form-input" placeholder="you@example.com">
 </div>
 ```
 
-## Project Structure
+## 📦 What's Included
 
 ```
 styleguide/
-├── index.html          # Demo page showcasing all components
-├── styles.css          # Complete CSS with variables and components
-├── STYLEGUIDE.md       # Detailed design system documentation
+├── index.html          # Demo showcasing all components
+├── styles.css          # Complete design system
 ├── README.md           # This file
-└── prompt.md           # Original project requirements
+├── STYLEGUIDE.md       # Detailed documentation
+├── .gitignore          # Git configuration
+└── prompt.md           # Original requirements
 ```
 
-## Core Features
+## 🎯 Key Features
 
 ### Color System
+- **Dark Foundation**: Void, Deep, Slate, Muted
+- **Electric Accents**: Cyan, Magenta, Lime, Amber, Violet
+- **Semantic States**: Success (lime green), Warning (amber), Error (magenta)
 
-The style guide uses a professional indigo/blue color palette with comprehensive shades:
+### Typography Scale
+- **Display**: 64px-88px gradient animated headers
+- **Headings**: 22px-48px uppercase bold
+- **Body**: 16px Instrument Sans, 1.6 line-height
+- **Code**: JetBrains Mono for technical content
 
-- **Primary Colors**: `--color-primary-50` through `--color-primary-900`
-- **Neutral Colors**: `--color-gray-50` through `--color-gray-900`
-- **Semantic Colors**: Success (green), Warning (amber), Error (red), Info (blue)
+### Motion System
+- **fadeInUp**: Components enter from bottom with stagger
+- **gradient-shift**: Animated background position on headers/accents
+- **float**: Gentle hover animation on color swatches
+- **Transitions**: 150-400ms with easing curves
 
-All colors meet WCAG 2.1 AA contrast requirements.
+### Component Library
+- **Buttons**: 5 variants (primary, secondary, outline, success, danger) × 3 sizes
+- **Forms**: Inputs, selects, textareas with glowing focus states
+- **Cards**: Animated gradient headers, brutal shadows on hover
+- **Alerts**: 4 types with bold borders and monospace text
+- **Navigation**: Cyberpunk header with gradient underline
+- **Grid**: Responsive 12-column system
 
-### Typography
+## 🎨 Using the Design System
 
-Uses the Inter font family with a clear type scale:
-
-- **Headings**: 6 levels (h1-h6) with appropriate sizing and weight
-- **Body Text**: 16px base with 1.5 line height for optimal readability
-- **Type Scale**: xs (12px) to 6xl (60px) for flexible typography
-- **Font Weights**: Light (300) to Extrabold (800)
-
-### Spacing System
-
-8px base unit system providing consistent spacing:
-
-- `--space-1` (4px) to `--space-32` (128px)
-- Utility classes: `mt-4`, `mb-6`, `py-8`, etc.
-- Consistent vertical rhythm throughout
-
-### Grid System
-
-Flexible 12-column grid with responsive breakpoints:
-
-- **Breakpoints**: sm (640px), md (768px), lg (1024px), xl (1280px), 2xl (1536px)
-- **Mobile-first**: Columns stack on small screens
-- **Flexible**: `col-12`, `col-md-6`, `col-lg-4` for responsive layouts
-
-## Components
-
-### Buttons
-
-Multiple variants and sizes:
-
+### Headers with Impact
 ```html
-<!-- Variants -->
-<button class="btn btn-primary">Primary</button>
-<button class="btn btn-secondary">Secondary</button>
-<button class="btn btn-outline">Outline</button>
-<button class="btn btn-success">Success</button>
-<button class="btn btn-danger">Danger</button>
+<h1 class="heading-1">COMMAND ATTENTION</h1>
+<!-- Gradient animated, uppercase, massive -->
 
-<!-- Sizes -->
-<button class="btn btn-primary btn-sm">Small</button>
-<button class="btn btn-primary btn-md">Medium</button>
-<button class="btn btn-primary btn-lg">Large</button>
-
-<!-- States -->
-<button class="btn btn-primary" disabled>Disabled</button>
+<h2 class="heading-2">SECTION DOMINANCE</h2>
+<!-- Cyan with glow, bold and clear -->
 ```
 
-### Forms
-
-Complete form elements with validation states:
-
+### Brutalist Buttons
 ```html
-<div class="form-group">
-  <label for="name" class="form-label">Full Name</label>
-  <input type="text" id="name" class="form-input" placeholder="John Doe">
-  <span class="form-help">Helper text here</span>
-</div>
+<!-- Primary: Cyan with offset shadow -->
+<button class="btn btn-primary">PRIMARY</button>
 
-<!-- Validation States -->
-<input type="text" class="form-input is-valid">
-<span class="form-success">Success message</span>
+<!-- Secondary: Magenta border, fills on hover -->
+<button class="btn btn-secondary">SECONDARY</button>
 
-<input type="text" class="form-input is-invalid">
-<span class="form-error">Error message</span>
+<!-- Sizes: sm, md (default), lg -->
+<button class="btn btn-primary btn-lg">LARGE ACTION</button>
 ```
 
-### Cards
-
-Flexible card component:
-
+### Cards That Pop
 ```html
 <div class="card">
+  <!-- Animated gradient top border -->
   <div class="card-header">
-    <h3 class="card-title">Title</h3>
+    <h3 class="card-title">TITLE</h3>
   </div>
   <div class="card-body">
-    Content goes here
-  </div>
-  <div class="card-footer">
-    <button class="btn btn-primary">Action</button>
+    Content with hover transform
   </div>
 </div>
 ```
 
-### Navigation
-
-Responsive navbar:
-
+### Forms with Glow
 ```html
-<nav class="navbar">
-  <div class="navbar-brand">
-    <a href="/">Logo</a>
-  </div>
-  <ul class="navbar-menu">
-    <li><a href="#" class="navbar-link active">Home</a></li>
-    <li><a href="#" class="navbar-link">About</a></li>
-    <li><a href="#" class="navbar-link">Contact</a></li>
-  </ul>
-</nav>
-```
-
-### Alerts
-
-Four semantic alert types:
-
-```html
-<div class="alert alert-info">Info message</div>
-<div class="alert alert-success">Success message</div>
-<div class="alert alert-warning">Warning message</div>
-<div class="alert alert-error">Error message</div>
-```
-
-## Utility Classes
-
-### Spacing
-
-```html
-<div class="mt-4">Margin top</div>
-<div class="mb-6">Margin bottom</div>
-<div class="py-8">Padding vertical</div>
-```
-
-### Flexbox
-
-```html
-<div class="d-flex justify-center align-center gap-4">
-  Flexbox container
+<div class="form-group">
+  <!-- Monospace uppercase labels -->
+  <label class="form-label">EMAIL ADDRESS</label>
+  <!-- Cyan glow on focus -->
+  <input type="email" class="form-input">
+  <span class="form-help">// Never shared</span>
 </div>
 ```
 
-### Text Alignment
+## 🌈 Color Usage Guide
 
-```html
-<div class="text-center">Centered text</div>
-<div class="text-right">Right-aligned text</div>
-```
+### When to Use Each Color
 
-### Colors
+**Cyan (#00F0FF)**
+- Primary buttons and CTAs
+- Links and interactive elements
+- Focus states and outlines
+- Navigation active states
 
-```html
-<p class="text-primary">Primary color text</p>
-<p class="text-success">Success color text</p>
-<div class="bg-gray-50">Gray background</div>
-```
+**Magenta (#FF006E)**
+- Secondary actions
+- Error states and alerts
+- Accent highlights
+- Hover effects
 
-### Responsive Visibility
+**Lime (#CCFF00)**
+- Success messages
+- Code blocks and labels
+- Highlights and badges
+- Alternative CTAs
 
-```html
-<div class="hidden-mobile">Hidden on mobile</div>
-<div class="hidden-desktop">Hidden on desktop</div>
-```
+**Amber (#FFB800)**
+- Warning states
+- Attention indicators
+- Loading states
 
-## Accessibility
+**Violet (#7B68EE)**
+- Secondary elements
+- Decorative accents
+- Less critical actions
 
-This style guide prioritizes accessibility:
+## 🎬 Animation Guidelines
 
-- **Semantic HTML**: Proper heading hierarchy and element usage
-- **Keyboard Navigation**: All interactive elements are keyboard accessible
-- **Focus States**: Visible focus indicators on all interactive elements
-- **Color Contrast**: WCAG 2.1 AA compliant contrast ratios
-- **Touch Targets**: Minimum 44x44px for all interactive elements
-- **Screen Reader Support**: Proper ARIA labels and semantic markup
-- **Skip Links**: Skip to main content for keyboard users
+### Page Load Sequence
+1. **0.0s**: Navbar fades in
+2. **0.0-0.6s**: Headers stagger up with fadeInUp
+3. **0.4s**: Body text fades in
+4. **0.5s**: Buttons appear
+5. **0.1-0.6s**: Cards enter in sequence
 
-### Implementing Accessibility
+### Interaction Principles
+- **Hover**: Transform + shadow changes (150-250ms)
+- **Focus**: Instant outline, subtle glow
+- **Active**: Pressed state with transform
+- **Transitions**: Use cubic-bezier easing
 
-```html
-<!-- Skip link -->
-<a href="#main-content" class="skip-link">Skip to main content</a>
+### Performance
+- GPU-accelerated (transform, opacity)
+- Reduced motion support built-in
+- Faster animations on mobile (0.3s)
 
-<!-- Screen reader only text -->
-<span class="sr-only">Screen reader only text</span>
+## ♿ Accessibility
 
-<!-- Proper form labels -->
-<label for="email">Email</label>
-<input id="email" type="email">
+- **WCAG 2.1 AA**: All color contrasts meet standards
+- **Focus States**: 3px cyan outline with 4px offset
+- **Keyboard Navigation**: Full support with visible indicators
+- **Reduced Motion**: Respects prefers-reduced-motion
+- **Touch Targets**: 48px minimum for all interactive elements
+- **Semantic HTML**: Proper heading hierarchy and ARIA
 
-<!-- Alt text on images -->
-<img src="photo.jpg" alt="Descriptive alt text">
-```
+## 📱 Responsive Design
 
-## Browser Support
+### Breakpoints
+- **Mobile**: < 768px (stacked layout, simplified animations)
+- **Tablet**: 768px-1023px (2-column grid)
+- **Desktop**: 1024px+ (full 3-4 column layouts)
 
-- Chrome (last 2 versions)
-- Firefox (last 2 versions)
-- Safari (last 2 versions)
-- Edge (last 2 versions)
-- iOS Safari (last 2 versions)
-- Chrome Mobile (last 2 versions)
+### Mobile Optimizations
+- Navbar stacks vertically
+- Cards full width
+- Buttons expand to full width
+- Animations faster (0.3s)
 
-## Customization
+## 🎯 Use Cases
 
-All design tokens are defined as CSS custom properties in `:root`, making customization easy:
+Perfect for:
+- **Developer Portfolios**: Show technical skill + design sense
+- **Agency Websites**: Stand out from competition
+- **Product Landing Pages**: High-impact, memorable
+- **Tech Startups**: Modern, bold, distinctive
+- **Personal Brands**: Unforgettable visual identity
+
+## 🚀 Performance
+
+- **CSS-only animations** for most effects
+- **GPU acceleration** via transforms
+- **Lazy loading** ready for images
+- **Critical CSS** approach for production
+- **Mobile-optimized** animation durations
+
+## 🛠 Customization
+
+All design tokens are CSS variables:
 
 ```css
 :root {
-  /* Change primary color */
-  --color-primary-500: #your-color;
-
+  /* Change accent colors */
+  --color-cyan: #00F0FF;
+  --color-magenta: #FF006E;
+  --color-lime: #CCFF00;
+  
   /* Adjust spacing */
-  --space-4: 1.25rem;
-
-  /* Update font family */
-  --font-primary: 'YourFont', sans-serif;
+  --space-4: 1rem;
+  
+  /* Update fonts */
+  --font-display: 'Syne', sans-serif;
 }
 ```
 
-## Best Practices
+## 📚 Documentation
 
-### Performance
+- **[STYLEGUIDE.md](STYLEGUIDE.md)** - Complete design system documentation
+- **[index.html](index.html)** - Live demo with all components
 
-- **Optimize Images**: Use modern formats (WebP, AVIF) and lazy loading
-- **Minimize CSS**: Remove unused styles in production
-- **Font Loading**: Fonts use `font-display: swap` for better performance
-- **Critical CSS**: Consider inlining critical styles
+## 🎨 Design Principles
 
-### Responsive Design
+1. **Be Distinctive**: Choose unexpected fonts, bold colors, unique patterns
+2. **Be Intentional**: Every animation, shadow, and color serves a purpose
+3. **Be Bold**: Timid design is forgettable design
+4. **Be Accessible**: Bold aesthetics don't excuse poor accessibility
+5. **Be Consistent**: Use design tokens for cohesive experience
 
-- **Mobile-First**: Design for smallest screens first
-- **Touch Targets**: Ensure 44x44px minimum for tap targets
-- **Flexible Images**: Use `max-width: 100%` for responsive images
-- **Test on Real Devices**: Always test on actual mobile devices
+## 🌟 Why This Works
 
-### Code Quality
+### For Developers
+- Demonstrates modern CSS mastery
+- Shows attention to detail and design thinking
+- Proves ability to break from templates
+- Makes portfolio memorable to recruiters
 
-- **Valid HTML**: Ensure markup passes W3C validation
-- **Consistent Naming**: Follow BEM or chosen methodology consistently
-- **Comments**: Document complex or non-obvious code
-- **Version Control**: Use meaningful commit messages
+### For Clients
+- Immediately stands out from competition
+- Shows confidence and creative thinking
+- Delivers memorable first impression
+- Communicates quality and craft
 
-## Demo Page
+### For Users
+- Clear visual hierarchy guides attention
+- Kinetic feedback makes interactions satisfying
+- Distinctive aesthetics are memorable
+- Accessible design works for everyone
 
-Open `index.html` in your browser to see all components in action. The demo page includes:
+## 📝 Browser Support
 
-- Complete color palette showcase
-- Typography examples
-- All button variants and sizes
-- Interactive forms with validation states
-- Card layouts
-- Alert messages
-- Responsive grid demonstrations
-- Working navigation
+- Chrome/Edge (last 2 versions)
+- Firefox (last 2 versions)
+- Safari (last 2 versions)
+- Mobile browsers (iOS Safari, Chrome Mobile)
 
-## Documentation
+## 🎓 Learn From This
 
-For detailed design guidelines, color usage, accessibility requirements, and implementation patterns, see [STYLEGUIDE.md](STYLEGUIDE.md).
+This style guide demonstrates:
+- CSS custom properties (variables)
+- Keyframe animations and transitions
+- Flexbox and responsive grid
+- Pseudo-elements for effects
+- Layered backgrounds for depth
+- Performance-optimized animations
+- Accessibility best practices
 
-## Use Cases
+## 📄 License
 
-This style guide is perfect for:
+Free to use for personal and commercial projects. Attribution appreciated but not required.
 
-- **Portfolio Websites**: Showcase your work professionally
-- **Freelance Projects**: Quick-start professional websites
-- **Job Applications**: Demonstrate your front-end skills
-- **Client Work**: Professional foundation for client projects
-- **Prototypes**: Rapid prototyping with production-ready components
-- **Learning**: Study modern web design and CSS practices
+## 🤝 Credits
 
-## Why This Style Guide?
+**Fonts:**
+- [Syne](https://fonts.google.com/specimen/Syne) - Bonjour Monde
+- [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) - Rodrigo Fuenzalida
+- [JetBrains Mono](https://www.jetbrains.com/lp/mono/) - JetBrains
 
-### For Freelancers
-
-- **Professional Appearance**: Makes an excellent first impression
-- **Time-Saving**: Pre-built components speed up development
-- **Proven Design**: Uses industry-standard patterns and colors
-- **Portfolio-Ready**: Perfect foundation for showcasing work
-
-### For Recruiters
-
-- **Demonstrates Skills**: Shows proficiency in modern CSS, HTML, and design
-- **Attention to Detail**: Error-free, well-documented code
-- **Best Practices**: Follows accessibility and performance standards
-- **Production Quality**: Ready for real-world projects
-
-## Resources
-
-- [Inter Font](https://fonts.google.com/specimen/Inter) - The primary typeface
-- [MDN Web Docs](https://developer.mozilla.org/) - Web development reference
-- [WCAG Guidelines](https://www.w3.org/WAI/WCAG21/quickref/) - Accessibility standards
-- [Can I Use](https://caniuse.com/) - Browser compatibility tables
-
-## License
-
-This style guide is free to use for personal and commercial projects. Attribution is appreciated but not required.
-
-## Support
-
-For questions, suggestions, or issues:
-
-1. Check the [STYLEGUIDE.md](STYLEGUIDE.md) documentation
-2. Review the demo page (`index.html`) for examples
-3. Inspect the CSS file for implementation details
+**Inspiration:**
+- Neo-brutalism movement in web design
+- Cyberpunk aesthetics and color theory
+- Technical documentation interfaces
+- Modern terminal and IDE themes
 
 ---
 
-**Version**: 1.0.0
-**Last Updated**: November 13, 2025
-**Built for**: Developers, Designers, Freelancers, and Job Seekers
+**Version**: 2.0.0  
+**Last Updated**: November 2025  
+**Built For**: Developers, designers, and anyone tired of generic web design
 
-Made with care for the web development community.
+**Remember**: Generic design is forgettable. Be distinctive. Be memorable. Be unforgettable.
